@@ -50,11 +50,16 @@ body { background: #000000; color: #f4f4f6; line-height: 1.65; overflow-x: hidde
   border-color: rgba(23,23,25,0.2);
   color: #171719;
 }
-:root[data-theme="light"] .service-eyebrow { color: #567078; }
+:root[data-theme="light"] .service-eyebrow,
+html.light .service-eyebrow { color: #334155; font-weight: 600; }
 :root[data-theme="light"] .service-lede,
 :root[data-theme="light"] .service-section p,
 :root[data-theme="light"] .service-faq p,
-:root[data-theme="light"] .service-list span { color: #616168; }
+:root[data-theme="light"] .service-list span,
+html.light .service-lede,
+html.light .service-section p,
+html.light .service-faq p,
+html.light .service-list span { color: #374151; }
 :root[data-theme="light"] .service-section,
 :root[data-theme="light"] .service-list li,
 :root[data-theme="light"] .service-faq,

@@ -38,27 +38,107 @@ a {
   text-decoration: none;
 }
 
-:root[data-theme="light"] {
+:root[data-theme="light"],
+html.light,
+html[data-theme="light"] {
   color-scheme: light;
   --background: #f7f7f5;
   --foreground: #171719;
-  --muted-foreground: #616168;
-  --muted-darker: #7c7c82;
-  --border: rgba(23, 23, 25, 0.1);
-  --border-strong: rgba(23, 23, 25, 0.2);
+  --muted-foreground: #374151;
+  --muted-darker: #4b5563;
+  --border: rgba(23, 23, 25, 0.12);
+  --border-strong: rgba(23, 23, 25, 0.22);
   --primary: #171719;
   --primary-foreground: #ffffff;
 }
 
-:root[data-theme="light"] body {
+:root[data-theme="light"] body,
+html.light body,
+html[data-theme="light"] body {
   background-color: var(--background) !important;
+  color: var(--foreground) !important;
 }
 
 :root[data-theme="light"] .nav-pill.scrolled,
 :root[data-theme="light"] .nav-pill.always-visible,
-:root[data-theme="light"] .mobile-dropdown {
+:root[data-theme="light"] .mobile-dropdown,
+html.light .nav-pill.scrolled,
+html.light .mobile-dropdown {
   background-color: rgba(247, 247, 245, 0.94);
   box-shadow: 0 10px 30px -10px rgba(23, 23, 25, 0.12);
+}
+
+:root[data-theme="light"] .hero-lede,
+html.light .hero-lede {
+  color: #374151 !important;
+}
+
+:root[data-theme="light"] .founder-bio,
+html.light .founder-bio {
+  color: #27272a !important;
+}
+
+:root[data-theme="light"] .founder-title-badge,
+html.light .founder-title-badge {
+  color: #4b5563 !important;
+  font-weight: 600;
+}
+
+:root[data-theme="light"] .eyebrow,
+html.light .eyebrow {
+  color: #334155 !important;
+  font-weight: 600;
+}
+
+:root[data-theme="light"] .competency-pill,
+html.light .competency-pill {
+  color: #18181b !important;
+  background: rgba(0, 0, 0, 0.05) !important;
+  border-color: rgba(0, 0, 0, 0.15) !important;
+}
+
+:root[data-theme="light"] .action-link,
+html.light .action-link {
+  color: #18181b !important;
+  border-color: rgba(0, 0, 0, 0.25) !important;
+}
+
+:root[data-theme="light"] .action-link:hover,
+html.light .action-link:hover {
+  color: #000000 !important;
+  border-color: #000000 !important;
+}
+
+:root[data-theme="light"] .philosophy-desc,
+html.light .philosophy-desc {
+  color: #374151 !important;
+}
+
+:root[data-theme="light"] .philosophy-num,
+html.light .philosophy-num {
+  color: #4b5563 !important;
+  font-weight: 600;
+}
+
+:root[data-theme="light"] .about-cta p,
+html.light .about-cta p {
+  color: #374151 !important;
+}
+
+:root[data-theme="light"] .site-footer,
+html.light .site-footer {
+  color: #4b5563 !important;
+  border-color: rgba(23, 23, 25, 0.12) !important;
+}
+
+:root[data-theme="light"] .footer-nav a,
+html.light .footer-nav a {
+  color: #374151 !important;
+}
+
+:root[data-theme="light"] .footer-nav a:hover,
+html.light .footer-nav a:hover {
+  color: #000000 !important;
 }
 
 /* Site Container matching main site */
