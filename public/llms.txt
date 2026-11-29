@@ -1,0 +1,47 @@
+# MindWorks AI
+
+> MindWorks AI (https://mindworksai.in/) is an artificial intelligence and web engineering agency founded by Ishaan Khan. We engineer autonomous AI agents, enterprise workflow automations, conversion-focused business websites, and custom web applications.
+
+## Identity & Disambiguation
+- **Name:** MindWorks AI
+- **Official Domain:** https://mindworksai.in/
+- **Founder & Lead Systems Architect:** Ishaan Khan (https://mindworksai.in/about/)
+- **Contact:** mindworks.ai.tech@gmail.com
+- **Disambiguation:** MindWorks AI is a commercial AI agency and digital systems development firm. It is distinct from the open-source MindWork AI desktop software (mindworkai.org) or ad-tech platforms.
+
+## Core Services
+
+### 1. AI Workflow Automation
+- Design and deployment of multi-step, automated business pipelines.
+- Connecting existing business tools (CRMs, communication apps, databases, spreadsheets) with intelligent AI processing.
+- Automated document extraction, lead routing, and business data synchronization with built-in human-in-the-loop review.
+- URL: https://mindworksai.in/services/ai-workflow-automation/
+
+### 2. Autonomous AI Agents & Chatbots
+- Custom AI agents capable of reasoning, knowledge retrieval (RAG), and executing actions across tool stacks.
+- Intelligent customer support and lead qualification assistants operating 24/7.
+- Enterprise knowledge assistants connected to internal documentation with strict privacy controls.
+- URL: https://mindworksai.in/services/ai-agents-chatbots/
+
+### 3. Strategic Web Design
+- High-performance, conversion-focused business websites.
+- Minimalist, sophisticated design language built for clarity, brand credibility, and visitor engagement.
+- Sub-second edge loading speeds, mobile-first responsiveness, and search engine optimization.
+- URL: https://mindworksai.in/services/web-design/
+
+### 4. Custom Web Applications
+- Bespoke internal portals, client dashboards, and SaaS product platforms.
+- Production-grade full-stack architecture tailored to exact business workflows.
+- API-first design with 100% client code and IP ownership.
+- URL: https://mindworksai.in/services/web-development/
+
+## Leadership
+- **Ishaan Khan** — Founder & Principal AI Systems Architect. Directs technical strategy, applied AI orchestration, and software engineering. Profile: https://mindworksai.in/about/
+
+## Official Channels
+- Website: https://mindworksai.in/
+- About & Leadership: https://mindworksai.in/about/
+- GitHub: https://github.com/ishaan-khann/mindworks
+- LinkedIn: https://www.linkedin.com/company/mindworksai/
+- X (Twitter): https://x.com/mindworks_ai
+- Instagram: https://www.instagram.com/mindworks.ai/
